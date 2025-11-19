@@ -1,0 +1,5 @@
+{
+  "name": "NeverAI",
+  "description": "Generate viral YouTube titles, SEO-optimized descriptions, and tags from your video script using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
